@@ -1,0 +1,2 @@
+moveHorizontal = false;
+moveVertical = true;

@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"oPoint",
+  "%Name":"oCollisionParent",
   "eventList":[],
   "managed":true,
-  "name":"oPoint",
+  "name":"oCollisionParent",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -21,21 +21,13 @@
   "physicsRestitution":0.1,
   "physicsSensor":false,
   "physicsShape":1,
-  "physicsShapePoints":[
-    {"x":0.0,"y":0.0,},
-    {"x":64.0,"y":0.0,},
-    {"x":64.0,"y":64.0,},
-    {"x":0.0,"y":64.0,},
-  ],
+  "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":true,
-  "spriteId":{
-    "name":"point",
-    "path":"sprites/point/point.yy",
-  },
+  "solid":false,
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

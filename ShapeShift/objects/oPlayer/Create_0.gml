@@ -22,7 +22,7 @@ onGround = true;
 //Wall
 onWall = 0;
 grav_wall = 0.1;
-xSpd_wJump = 4;
+xSpd_wJump = 5;
 ySpd_wJump = -4;
 ySpd_max_wall = 5;
 wall_jump_delay = 0;

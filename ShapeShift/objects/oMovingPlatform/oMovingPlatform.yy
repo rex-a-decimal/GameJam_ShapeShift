@@ -1,15 +1,21 @@
 {
   "$GMObject":"",
-  "%Name":"oSquare",
-  "eventList":[],
+  "%Name":"oMovingPlatform",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"oSquare",
+  "name":"oMovingPlatform",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
     "path":"folders/Objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"oCollisionParent",
+    "path":"objects/oCollisionParent/oCollisionParent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -28,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"square",
-    "path":"sprites/square/square.yy",
+    "name":"point_block",
+    "path":"sprites/point_block/point_block.yy",
   },
   "spriteMaskId":null,
   "visible":true,

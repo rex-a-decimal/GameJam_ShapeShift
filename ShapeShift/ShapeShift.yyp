@@ -28,17 +28,18 @@
   },
   "name":"ShapeShift",
   "resources":[
+    {"id":{"name":"oCollisionParent","path":"objects/oCollisionParent/oCollisionParent.yy",},},
     {"id":{"name":"oEnd","path":"objects/oEnd/oEnd.yy",},},
     {"id":{"name":"oLine","path":"objects/oLine/oLine.yy",},},
+    {"id":{"name":"oMovingPlatform","path":"objects/oMovingPlatform/oMovingPlatform.yy",},},
     {"id":{"name":"oPlayer","path":"objects/oPlayer/oPlayer.yy",},},
-    {"id":{"name":"oPoint","path":"objects/oPoint/oPoint.yy",},},
     {"id":{"name":"oSolid","path":"objects/oSolid/oSolid.yy",},},
     {"id":{"name":"oSpike","path":"objects/oSpike/oSpike.yy",},},
-    {"id":{"name":"oSquare","path":"objects/oSquare/oSquare.yy",},},
     {"id":{"name":"oStart","path":"objects/oStart/oStart.yy",},},
     {"id":{"name":"oUI","path":"objects/oUI/oUI.yy",},},
     {"id":{"name":"sBack","path":"objects/sBack/sBack.yy",},},
     {"id":{"name":"PointRoom","path":"rooms/PointRoom/PointRoom.yy",},},
+    {"id":{"name":"SquareRoom","path":"rooms/SquareRoom/SquareRoom.yy",},},
     {"id":{"name":"applyCollisions","path":"scripts/applyCollisions/applyCollisions.yy",},},
     {"id":{"name":"generalfunctions","path":"scripts/generalfunctions/generalfunctions.yy",},},
     {"id":{"name":"pointPhysics","path":"scripts/pointPhysics/pointPhysics.yy",},},
@@ -55,6 +56,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"PointRoom","path":"rooms/PointRoom/PointRoom.yy",},},
+    {"roomId":{"name":"SquareRoom","path":"rooms/SquareRoom/SquareRoom.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

@@ -4,7 +4,7 @@ moveDir = rightKey - leftKey;
 xSpd = moveDir * moveSpd;
 
 // Checks if player is on the ground
-if (place_meeting(x, y + 1, oSolid) && ySpd >= 0) {
+if (place_meeting(x, y + 1, oCollisionParent) && ySpd >= 0) {
     onGround = true;
     jumpCount = 0;
 } else {
